@@ -17,15 +17,15 @@ Change
 Clearance
 Lambs
 Crossbred Lambs
-60,524
+58,077
 16 - 60kg
-36kg
-$134 - $255
-$213
--1
-424 - 747c
-594c
-13
+37kg
+$170 - $255
+$216
+1
+497 - 747c
+593c
+8
 85%
 Lambs
 Merino Wether Lambs
@@ -65,16 +65,16 @@ $186
 100%
 Lambs
 First Cross Ewe Lambs
-3,613
+3,575
 23 - 53kg
 39kg
 $214 - $383
-$289
-4
-637 - 1,093c
-772c
-14
-47%
+$290
+6
+695 - 1,093c
+775c
+18
+46%
 Lambs
 Shedding Breed Lambs
 4,074

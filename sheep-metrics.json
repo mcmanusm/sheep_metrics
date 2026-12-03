@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-02T08:09:47.423Z",
+  "updated_at": "2026-12-03T12:46:19.790Z",
   "national": [
     {
       "stock_category": "Lambs",
       "category": "Crossbred Lambs",
-      "offered": "60,524",
+      "offered": "58,077",
       "weight_range": "16 - 60kg",
-      "avg_weight": "36kg",
-      "dollar_head_range": "$134 - $255",
-      "avg_dollar_head": "$213",
-      "change_dollar_head": "-1",
-      "c_kg_range": "424 - 747c",
-      "avg_c_kg": "594c",
-      "change_c_kg": "13",
+      "avg_weight": "37kg",
+      "dollar_head_range": "$170 - $255",
+      "avg_dollar_head": "$216",
+      "change_dollar_head": "1",
+      "c_kg_range": "497 - 747c",
+      "avg_c_kg": "593c",
+      "change_c_kg": "8",
       "clearance": "85%"
     },
     {
@@ -60,16 +60,16 @@
     {
       "stock_category": "Lambs",
       "category": "First Cross Ewe Lambs",
-      "offered": "3,613",
+      "offered": "3,575",
       "weight_range": "23 - 53kg",
       "avg_weight": "39kg",
       "dollar_head_range": "$214 - $383",
-      "avg_dollar_head": "$289",
-      "change_dollar_head": "4",
-      "c_kg_range": "637 - 1,093c",
-      "avg_c_kg": "772c",
-      "change_c_kg": "14",
-      "clearance": "47%"
+      "avg_dollar_head": "$290",
+      "change_dollar_head": "6",
+      "c_kg_range": "695 - 1,093c",
+      "avg_c_kg": "775c",
+      "change_c_kg": "18",
+      "clearance": "46%"
     },
     {
       "stock_category": "Lambs",
