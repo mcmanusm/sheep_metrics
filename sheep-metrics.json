@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-10T01:01:16.139Z",
+  "updated_at": "2026-12-12T03:35:49.486Z",
   "national": [
     {
       "stock_category": "Lambs",
       "category": "Crossbred Lambs",
-      "offered": "38,049",
+      "offered": "38,974",
       "weight_range": "15 - 63kg",
       "avg_weight": "37kg",
       "dollar_head_range": "$154 - $265",
-      "avg_dollar_head": "$213",
-      "change_dollar_head": "-3",
+      "avg_dollar_head": "$212",
+      "change_dollar_head": "-4",
       "c_kg_range": "486 - 765c",
-      "avg_c_kg": "597c",
-      "change_c_kg": "2",
-      "clearance": "80%"
+      "avg_c_kg": "593c",
+      "change_c_kg": "-2",
+      "clearance": "83%"
     },
     {
       "stock_category": "Lambs",
@@ -50,12 +50,12 @@
       "weight_range": "22 - 67kg",
       "avg_weight": "39kg",
       "dollar_head_range": "$211 - $416",
-      "avg_dollar_head": "$274",
-      "change_dollar_head": "-3",
+      "avg_dollar_head": "$280",
+      "change_dollar_head": "3",
       "c_kg_range": "520 - 955c",
-      "avg_c_kg": "726c",
-      "change_c_kg": "-4",
-      "clearance": "63%"
+      "avg_c_kg": "737c",
+      "change_c_kg": "7",
+      "clearance": "69%"
     },
     {
       "stock_category": "Lambs",
@@ -64,25 +64,25 @@
       "weight_range": "20 - 60kg",
       "avg_weight": "35kg",
       "dollar_head_range": "$187 - $228",
-      "avg_dollar_head": "$209",
-      "change_dollar_head": "-20",
-      "c_kg_range": "584 - 664c",
-      "avg_c_kg": "621c",
-      "change_c_kg": "9",
-      "clearance": "94%"
+      "avg_dollar_head": "$210",
+      "change_dollar_head": "-19",
+      "c_kg_range": "524 - 664c",
+      "avg_c_kg": "615c",
+      "change_c_kg": "3",
+      "clearance": "100%"
     },
     {
       "stock_category": "Lambs",
       "category": "Composite/Other Breed Lambs",
-      "offered": "7,548",
-      "weight_range": "27 - 60kg",
-      "avg_weight": "39kg",
-      "dollar_head_range": "$171 - $252",
-      "avg_dollar_head": "$222",
-      "change_dollar_head": "0",
+      "offered": "8,242",
+      "weight_range": "19 - 60kg",
+      "avg_weight": "38kg",
+      "dollar_head_range": "$151 - $252",
+      "avg_dollar_head": "$218",
+      "change_dollar_head": "-4",
       "c_kg_range": "490 - 618c",
-      "avg_c_kg": "563c",
-      "change_c_kg": "-17",
+      "avg_c_kg": "567c",
+      "change_c_kg": "-13",
       "clearance": "95%"
     },
     {
@@ -91,13 +91,13 @@
       "offered": "291",
       "weight_range": "41 - 85kg",
       "avg_weight": "61kg",
-      "dollar_head_range": "$424 - $452",
-      "avg_dollar_head": "$444",
+      "dollar_head_range": "$424 - $530",
+      "avg_dollar_head": "$500",
       "change_dollar_head": "-",
-      "c_kg_range": "616 - 794c",
-      "avg_c_kg": "743c",
+      "c_kg_range": "616 - 945c",
+      "avg_c_kg": "875c",
       "change_c_kg": "-",
-      "clearance": "35%"
+      "clearance": "100%"
     },
     {
       "stock_category": "Sheep",
@@ -128,18 +128,32 @@
       "clearance": "100%"
     },
     {
+      "stock_category": "Joined Ewes",
+      "category": "SM Shedding Breed Ewes",
+      "offered": "119",
+      "weight_range": "31 - 77kg",
+      "avg_weight": "48kg",
+      "dollar_head_range": "$300 - $300",
+      "avg_dollar_head": "$300",
+      "change_dollar_head": "-",
+      "c_kg_range": "630 - 630c",
+      "avg_c_kg": "630c",
+      "change_c_kg": "-",
+      "clearance": "50%"
+    },
+    {
       "stock_category": "NSM Ewes",
       "category": "Merino Ewe Hoggets",
       "offered": "6,703",
       "weight_range": "29 - 75kg",
       "avg_weight": "50kg",
       "dollar_head_range": "$202 - $432",
-      "avg_dollar_head": "$329",
-      "change_dollar_head": "23",
+      "avg_dollar_head": "$333",
+      "change_dollar_head": "26",
       "c_kg_range": "469 - 849c",
-      "avg_c_kg": "664c",
-      "change_c_kg": "25",
-      "clearance": "71%"
+      "avg_c_kg": "662c",
+      "change_c_kg": "23",
+      "clearance": "83%"
     },
     {
       "stock_category": "NSM Ewes",
@@ -148,12 +162,12 @@
       "weight_range": "35 - 86kg",
       "avg_weight": "59kg",
       "dollar_head_range": "$200 - $378",
-      "avg_dollar_head": "$306",
-      "change_dollar_head": "-13",
+      "avg_dollar_head": "$305",
+      "change_dollar_head": "-15",
       "c_kg_range": "339 - 689c",
-      "avg_c_kg": "522c",
-      "change_c_kg": "-6",
-      "clearance": "90%"
+      "avg_c_kg": "518c",
+      "change_c_kg": "-10",
+      "clearance": "92%"
     },
     {
       "stock_category": "NSM Ewes",
@@ -186,16 +200,16 @@
     {
       "stock_category": "NSM Ewes",
       "category": "Composite/Other Breed Ewes",
-      "offered": "3,557",
+      "offered": "3,772",
       "weight_range": "20 - 101kg",
-      "avg_weight": "54kg",
+      "avg_weight": "55kg",
       "dollar_head_range": "$212 - $446",
-      "avg_dollar_head": "$276",
-      "change_dollar_head": "-61",
-      "c_kg_range": "401 - 741c",
-      "avg_c_kg": "581c",
-      "change_c_kg": "-152",
-      "clearance": "49%"
+      "avg_dollar_head": "$283",
+      "change_dollar_head": "-54",
+      "c_kg_range": "367 - 741c",
+      "avg_c_kg": "524c",
+      "change_c_kg": "-210",
+      "clearance": "66%"
     }
   ]
 }
