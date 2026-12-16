@@ -17,40 +17,196 @@ Change
 Clearance
 Lambs
 Crossbred Lambs
-925
-22 - 48kg
-33kg
-$160 - $196
-$180
--32
-546 - 546c
-546c
--51
+45,082
+14 - 67kg
+36kg
+$141 - $255
+$208
+-5
+507 - 766c
+576c
+-22
+81%
+Lambs
+Merino Wether Lambs
+10,661
+19 - 58kg
+34kg
+$155 - $254
+$193
+5
+495 - 678c
+587c
+6
+84%
+Lambs
+Merino Ewe Lambs
+246
+40 - 59kg
+48kg
+$300 - $300
+$300
+-
+629 - 629c
+629c
+-
 100%
 Lambs
+First Cross Ewe Lambs
+5,028
+20 - 77kg
+41kg
+$186 - $385
+$285
+5
+520 - 871c
+748c
+11
+38%
+Lambs
+Shedding Breed Lambs
+2,124
+21 - 62kg
+37kg
+$175 - $220
+$205
+-4
+545 - 642c
+573c
+-42
+72%
+Lambs
 Composite/Other Breed Lambs
-694
-19 - 38kg
-29kg
-$151 - $201
-$181
--41
-609 - 615c
-612c
-50
+6,450
+19 - 61kg
+36kg
+$151 - $238
+$208
+-14
+544 - 615c
+586c
+23
+91%
+Sheep
+Merino Wethers
+3,480
+30 - 71kg
+47kg
+$158 - $221
+$182
+9
+350 - 445c
+395c
+18
 100%
+Joined Ewes
+SIL Merino Ewes
+60
+49 - 82kg
+69kg
+$300 - $300
+$300
+-
+437 - 437c
+437c
+-
+100%
+Joined Ewes
+SIL First Cross Ewes
+410
+48 - 84kg
+69kg
+$340 - $340
+$340
+-
+496 - 496c
+496c
+-
+100%
+Joined Ewes
+SIL Shedding Breed Ewes
+330
+46 - 73kg
+60kg
+$354 - $354
+$354
+-
+593 - 593c
+593c
+-
+100%
+Joined Ewes
+Joined Ewes & Lambs (Mixed)
+1,699
+40 - 99kg
+65kg
+$362 - $411
+$396
+-
+586 - 694c
+647c
+-
+81%
+NSM Ewes
+Merino Ewe Hoggets
+3,795
+32 - 78kg
+51kg
+$230 - $411
+$293
+-40
+476 - 746c
+620c
+-42
+76%
+NSM Ewes
+Merino Ewes
+9,349
+34 - 92kg
+58kg
+$189 - $407
+$304
+0
+339 - 725c
+527c
+9
+45%
+NSM Ewes
+First Cross Ewes
+1,720
+34 - 94kg
+64kg
+$341 - $500
+$418
+80
+572 - 898c
+653c
+129
+55%
+NSM Ewes
+Shedding Breed Ewes
+697
+34 - 86kg
+56kg
+$280 - $352
+$298
+40
+479 - 834c
+520c
+-54
+88%
 NSM Ewes
 Composite/Other Breed Ewes
-215
-59 - 86kg
-70kg
-$262 - $262
-$262
--
-376 - 376c
-376c
--
-100%
+5,118
+26 - 96kg
+54kg
+$174 - $482
+$347
+59
+376 - 788c
+639c
+95
+76%
 -
 +
 94%
