@@ -17,16 +17,16 @@ Change
 Clearance
 Lambs
 Crossbred Lambs
-45,082
+44,157
 14 - 67kg
 36kg
 $141 - $255
-$208
--5
+$209
+-3
 507 - 766c
-576c
--22
-81%
+577c
+-16
+80%
 Lambs
 Merino Wether Lambs
 10,661
@@ -77,16 +77,16 @@ $205
 72%
 Lambs
 Composite/Other Breed Lambs
-6,450
-19 - 61kg
-36kg
-$151 - $238
-$208
--14
+5,756
+26 - 61kg
+37kg
+$192 - $238
+$212
+-7
 544 - 615c
-586c
-23
-91%
+582c
+15
+90%
 Sheep
 Merino Wethers
 3,480
@@ -94,10 +94,10 @@ Merino Wethers
 47kg
 $158 - $221
 $182
-9
+-16
 350 - 445c
 395c
-18
+-66
 100%
 Joined Ewes
 SIL Merino Ewes
@@ -166,10 +166,10 @@ Merino Ewes
 58kg
 $189 - $407
 $304
-0
+-1
 339 - 725c
 527c
-9
+8
 45%
 NSM Ewes
 First Cross Ewes
@@ -197,16 +197,16 @@ $298
 88%
 NSM Ewes
 Composite/Other Breed Ewes
-5,118
+4,903
 26 - 96kg
-54kg
+53kg
 $174 - $482
-$347
-59
-376 - 788c
-639c
-95
-76%
+$352
+69
+479 - 788c
+654c
+131
+75%
 -
 +
 94%
